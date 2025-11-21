@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>My Resume</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Biodata</a>
+    </nav>
+</header>
+
+<section class="content-box" id="resume-content">
+
+    <h1>Somayya Pujar</h1>
+    <p><strong>Qualification:</strong> B.E. (Computer Science and Engineering) — Martha Mandal Engineering College, Belagavi</p>
+    <p><strong>Contact:</strong> somupujar4@gamil.com | +91 8050497729</p>
+
+    <h2>Career Objective</h2>
+    <p>To build practical web and AI solutions applying knowledge of front-end technologies and machine learning concepts.</p>
+
+    <h2>Education</h2>
+    <ul>
+        <li>B.E. (Computer Science & Engineering), Martha Mandal Engineering College, Belagavi</li>
+        <li>Intermediate – 2021</li>
+        <li>SSC – 2019</li>
+    </ul>
+
+    <h2>Skills / Practical Knowledge</h2>
+    <ul>
+        <li>HTML, CSS, JavaScript (Practical knowledge)</li>
+        <li>Basic Python / Java</li>
+        <li>Web development and frontend design</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <p>AI Chatbot for College Queries — currently in progress (project focuses on answering college-related queries using NLP techniques).</p>
+
+    <h2>Certificates</h2>
+    <p>IBM sKILL SCRAFT (as provided)</p>
+
+
+    <div style="text-align:center; margin-top:18px;">
+        <button class="download-btn" onclick="downloadPDF('resume-content', 'My_Resume.pdf')">Download as PDF</button>
+    </div>
+
+</section>
+
+<!-- PDF libraries (html2canvas + jsPDF) and site script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
